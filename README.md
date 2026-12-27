@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<a href="https://abekus.ai/public-leagues/opencode-26-league-december?platformRegistered=true">
+<a href="https://abekus.ai/leagues/opencode-26-league-january">
   <img src="./assets/Banner.png" alt="Daily DSA Mastery Challenge — OpenCode IIITA × Abekus.ai" width="100%"/>
 </a>
 
@@ -11,7 +11,7 @@
 ![OpenCode](https://img.shields.io/badge/Initiative-OpenCode-2563EB?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-DSA-16A34A?style=for-the-badge)
 
-[![Join the League](https://img.shields.io/badge/Join%20the%20League-OpenCode%20'26-2563EB?style=for-the-badge)](https://abekus.ai/public-leagues/opencode-26-league-december?platformRegistered=true)
+[![Join the League](https://img.shields.io/badge/Join%20the%20League-OpenCode%20'26-2563EB?style=for-the-badge)](https://abekus.ai/leagues/opencode-26-league-january)
 
 **[Explore Abekus.ai →](https://abekus.ai/)**
 
@@ -45,7 +45,7 @@ The league serves as the designated platform for participating in the Daily DSA 
 
 <div align="center">
 
-[![Join OpenCode League](https://img.shields.io/badge/START%20LEARNING-JOIN%20THE%20LEAGUE-FFC107?style=for-the-badge)](https://abekus.ai/public-leagues/opencode-26-league-december?platformRegistered=true)
+[![Join OpenCode League](https://img.shields.io/badge/START%20LEARNING-JOIN%20THE%20LEAGUE-FFC107?style=for-the-badge)](https://abekus.ai/leagues/opencode-26-league-january)
 
 </div>
 
@@ -119,7 +119,7 @@ No individual issue assignment is required.
 
 Please read the respective issue instructions before participating.
 
-**Daily challenge platform:** [OpenCode '26 League on Abekus](https://abekus.ai/public-leagues/opencode-26-league-december?platformRegistered=true)
+**Daily challenge platform:** [OpenCode '26 League on Abekus](https://abekus.ai/leagues/opencode-26-league-january)
 
 ---
 
@@ -182,7 +182,7 @@ Empowering learners to strengthen their skills through structured learning and p
 
 We extend our sincere gratitude to **Abekus.ai** for supporting this initiative and helping foster a culture of continuous learning.
 
-[Visit Abekus.ai](https://abekus.ai/) • [Join the OpenCode League](https://abekus.ai/public-leagues/opencode-26-league-december?platformRegistered=true)
+[Visit Abekus.ai](https://abekus.ai/) • [Join the OpenCode League](https://abekus.ai/leagues/opencode-26-league-january)
 
 </div>
 
