@@ -70,11 +70,16 @@ Throughout this initiative, participants will use Abekus to:
 
 ## 📚 Learning Roadmap
 
+Explore the designated learning tracks on Abekus.ai and earn OpenCode points through verified course completion.
+
 | Course | Focus |
 | :--- | :--- |
-| DSA — Algorithms & Core Patterns | Algorithmic foundations and problem-solving patterns |
-| DSA — Dynamic Programming & Graphs | Advanced algorithmic techniques |
-| DSA — Interview Mastery | Interview-oriented preparation, subject to schedule |
+| [Generative AI Engineering](https://abekus.ai/course/path/generative-ai-engineering) | Generative AI and modern AI applications |
+| [JavaScript Mastery](https://abekus.ai/course/path/javascript-mastery) | JavaScript programming and development |
+
+Participants can earn up to **100 OpenCode points per completed course**, subject to milestone verification.
+
+For detailed submission instructions and milestone rewards, refer to the [Abekus Course Progress Challenge](../../issues/30).
 
 ## ⚡ How the Challenge Works
 
